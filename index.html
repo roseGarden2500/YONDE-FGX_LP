@@ -12,6 +12,8 @@
             --accent: #2b6cb0;
             --cta: #28a745;
             --cta-sub: #1e7e34;
+            --booth-btn: #fc4d50;
+            --booth-btn-hover: #e03b3e;
             --vector-btn: #0066cc;
             --text: #2d3748;
             --bg: #f7fafc;
@@ -241,6 +243,13 @@
             background: #218838;
             transform: translateY(-2px);
         }
+        .btn-booth {
+            background: var(--booth-btn);
+        }
+        .btn-booth:hover {
+            background: var(--booth-btn-hover);
+            transform: translateY(-2px);
+        }
         .btn-vector {
             background: var(--vector-btn);
         }
@@ -314,7 +323,7 @@
             <div>
                 <h2>YONDE-FGXとは？</h2>
                 <p><strong>YONDE-FGX（Your Offline Narration &amp; Dictation Engine）</strong>は、音声合成エンジンおよび音声モデルを活用し、社外秘の原稿や外部へ流出したくないテキストからも安全に日本語ナレーション音声ファイルを生成できる、完全ローカル完結型のデスクトップアプリケーションです。</p>
-                <p>テキスト解析から音声合成、WAV / MP3 ファイル出力まですべてお使いの PC 内で完結するため、入力した文章や音声データが外部のサーバーへ送信されることは一切ありません。インストーラーやレジストリを使用しないポータブル構成を採用しており、ZIP ファイルを解凍して <code>YONDE-FGX.exe</code> を起動するだけですぐにご利用いただけます。</p>
+                <p>テキスト解析から音声合成、WAV / MP3 ファイル出力まですべてお使いの PC 内で完結するため、入力した文章や音声データが外部サーバーへ送信されることは一切ありません。インストーラーやレジストリを使用しないポータブル構成を採用しており、ZIP ファイルを解凍して <code>YONDE-FGX.exe</code> を起動するだけですぐにご利用いただけます。</p>
             </div>
             <div>
                 <img src="YONDE-FGX-Open.png" alt="YONDE-FGX メイン画面" class="hero-screenshot">
@@ -424,7 +433,7 @@
 
         <h2>試用制限とライセンスについて</h2>
         <p>本ソフトウェアはシェアウェアです。インストール後、<strong>無料試用枠【5回】</strong>まで機能をお試しいただけます。</p>
-        <p>試用中または上限回数に達した後は、画面下部の <strong>「ライセンス登録」</strong> ボタンから「YONDE-FGX ライセンス認証」ダイアログを開き、お名前（または組織名）と正規ライセンスキー（<strong>1ライセンスにつき、同一所有者の PC 3台まで登録可能</strong>）を入力して認証することで、引き続き無制限にご利用いただけます。</p>
+        <p>試用中または上限回数に達した後は、画面下部の <strong>「ライセンス登録」</strong> ボタンから「YONDE-FGX ライセンス認証」ダイアログを開き、お名前（または組織名）と正規ライセンスキー（<strong>1ライセンスにつき、同一所有者の PC 3台まで登録可能</strong>）を入力して認証することで、引き続き無制限にご利用いただけます。正規ライセンスキーは BOOTH または Vector からご購入いただけます。</p>
 
         <!-- 免責事項 -->
         <div class="disclaimer-box">
@@ -448,11 +457,12 @@
             <p>まずは無料試用版（5回まで）で、ローカル完結の日本語ナレーション生成をお試しください。</p>
             <div class="cta-buttons">
                 <a href="https://github.com/roseGarden2500/YONDE-FGX_LP/releases/download/v1.0.0/YONDE-FGX_v1.0.0.zip" class="btn btn-download">YONDE-FGX ダウンロード (.zip)</a>
+                <a href="https://featuregatex.booth.pm/items/9295480" target="_blank" rel="noopener noreferrer" class="btn btn-booth">ライセンスをBOOTHで購入</a>
                 <a href="#" class="btn btn-vector">ライセンスをVectorで購入（準備中）</a>
             </div>
             <div class="download-note">
-                <strong>※ ダウンロード・ご利用時のご注意：</strong>
-                ZIP ファイルを解凍する際は、<code>YONDE-FGX.exe</code> と同梱フォルダ（<code>VoiceAssets</code> 等）の階層構造を崩さずすべて展開してください。また、生成音声を公開・商用利用する際は、使用した音声モデルの利用規約およびクレジット表記ルールをご確認ください。
+                <strong>※ ダウンロード・購入・ご利用時のご注意：</strong>
+                ZIP ファイルを解凍する際は、<code>YONDE-FGX.exe</code> と同梱フォルダ（<code>VoiceAssets</code> 等）の階層構造を崩さずすべて展開してください。BOOTHで購入された場合は、同梱の案内手順に従ってライセンスキー発行をご連絡ください。また、生成音声を公開・商用利用する際は、使用した音声モデルの利用規約およびクレジット表記ルールをご確認ください。
             </div>
         </div>
 
